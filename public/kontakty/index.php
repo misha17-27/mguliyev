@@ -20,7 +20,8 @@ include __DIR__ . '/../../app/partials/head.php';
       <div class="cg"><em><?= t('contacts.t7') ?></em><span><?= t('contacts.t8') ?></span></div>
     </div>
     <?php /* WhatsApp и адрес: кнопка и строка появляются, когда поля
-           заполнены в панели. Пока пусто — видимая пометка. */ ?>
+           заполнены в панели. Пусто — ничего: студия работает онлайн,
+           и адреса для визитов у неё нет. */ ?>
     <?php if (wa_href() !== '' || has_s('address')): ?>
       <p style="margin-top:18px">
         <?php if (wa_href() !== ''): ?>
@@ -30,8 +31,6 @@ include __DIR__ . '/../../app/partials/head.php';
           <span class="note" style="margin-left:12px"><?= e(s('address')) ?></span>
         <?php endif; ?>
       </p>
-    <?php else: ?>
-      <p class="note"><?= e(sv('whatsapp')) ?> · <?= e(sv('address')) ?></p>
     <?php endif; ?>
 
     <?php /* Форма — сразу за телефоном и почтой. Ниже она стояла за четырьмя

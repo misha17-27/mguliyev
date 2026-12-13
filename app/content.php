@@ -1020,7 +1020,7 @@ function schema_graph(array $ctx): array
         $org['@type'] = 'ProfessionalService';
         $org['address']['streetAddress'] = s('address');
     }
-    $same = array_values(array_filter([su('instagram'), su('facebook'), su('tiktok')],
+    $same = array_values(array_filter([su('instagram'), su('facebook'), su('tiktok'), su('linkedin'), su('behance')],
                          static fn($u) => strpos($u, 'http') === 0));
     if ($same) $org['sameAs'] = $same;
 

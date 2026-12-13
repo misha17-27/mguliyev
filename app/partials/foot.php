@@ -12,18 +12,16 @@
         <li><a href="<?= htmlspecialchars(u('/o-studii/'), ENT_QUOTES) ?>"><?= t('nav.about') ?></a></li><li><a href="<?= htmlspecialchars(u('/portfolio/'), ENT_QUOTES) ?>"><?= t('nav.portfolio') ?></a></li><li><a href="<?= htmlspecialchars(u('/') . '#process', ENT_QUOTES) ?>"><?= t('footer.how') ?></a></li><li><a href="<?= htmlspecialchars(u('/tseny/'), ENT_QUOTES) ?>"><?= t('nav.price') ?></a></li><li><a href="<?= htmlspecialchars(u('/kontakty/'), ENT_QUOTES) ?>"><?= t('nav.contacts') ?></a></li><li><a href="<?= htmlspecialchars(u('/') . '#faq', ENT_QUOTES) ?>"><?= t('footer.faq') ?></a></li>
       </ul></div>
       <div class="fcol"><h2><?= t('nav.contacts') ?></h2><ul>
-        <?php /* Контакты и соцсети — из настроек панели. Незаполненное
-           показывается пометкой, а не пропадает молча: так видно,
-           что данные ждут, а не что их решили не показывать. */ ?>
+        <?php /* Контакты и соцсети — из настроек панели. Соцсеть без адреса
+           не показывается: пометка «уточнить» на живом сайте выглядит
+           как недоделка. */ ?>
         <li><a href="<?= e(tel_href()) ?>"><?= e(sv('phone')) ?></a></li>
         <li><a href="mailto:<?= e(s('email')) ?>"><?= e(sv('email')) ?></a></li>
-        <?php foreach (['instagram' => 'Instagram', 'facebook' => 'Facebook', 'tiktok' => 'TikTok'] as $k => $nm):
+        <?php foreach (['instagram' => 'Instagram', 'facebook' => 'Facebook', 'tiktok' => 'TikTok', 'linkedin' => 'LinkedIn', 'behance' => 'Behance'] as $k => $nm):
             $href = su($k);
-            if ($href === '' && $k === 'tiktok') continue;   // TikTok необязателен
+            if ($href === '') continue;
         ?>
-          <li><?php if ($href !== ''): ?>
-            <a href="<?= e($href) ?>" target="_blank" rel="noopener me"><?= e($k === 'instagram' && s('instagram_name') !== '' ? s('instagram_name') : $nm) ?></a>
-          <?php else: ?><span><?= e(sv($k)) ?></span><?php endif; ?></li>
+          <li><a href="<?= e($href) ?>" target="_blank" rel="noopener me"><?= e($k === 'instagram' && s('instagram_name') !== '' ? s('instagram_name') : $nm) ?></a></li>
         <?php endforeach; ?>
       </ul></div>
     </div>

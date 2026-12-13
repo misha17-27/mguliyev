@@ -327,7 +327,9 @@ include __DIR__ . '/../app/partials/head.php';
       <div class="cg"><em><?= t('home.t132') ?></em><a href="<?= e(tel_href()) ?>"><?= e(sv('phone')) ?></a></div>
       <?php /* Ссылка появляется, только когда адрес профиля задан: ссылка
            в никуда хуже отсутствия ссылки. */ ?>
-      <div class="cg"><em>Instagram</em><?php if (su('instagram') !== ''): ?><a href="<?= e(su('instagram')) ?>" target="_blank" rel="noopener me"><?= e(s('instagram_name') !== '' ? s('instagram_name') : su('instagram')) ?></a><?php else: ?><span><?= e(sv('instagram')) ?></span><?php endif; ?></div>
+      <?php if (su('instagram') !== ''): ?>
+      <div class="cg"><em>Instagram</em><a href="<?= e(su('instagram')) ?>" target="_blank" rel="noopener me"><?= e(s('instagram_name') !== '' ? s('instagram_name') : su('instagram')) ?></a></div>
+      <?php endif; ?>
       <div class="cg"><em><?= t('home.t133') ?></em><span><?= t('home.t134') ?></span></div>
       <?php /* Часы — из настройки панели, как в меню: копия в словаре с ней расходилась. */ ?>
       <div class="cg"><em><?= t('home.t135') ?></em><span><?= e(sv('hours')) ?></span></div>
