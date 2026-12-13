@@ -28,6 +28,7 @@
     <div class="fbot">
       <span>© 2026 MGuliyev Studio</span>
       <span><?= t('footer.city') ?></span>
+      <span><?= t('world.footer') ?></span>
       <?php if (su('privacy_url') !== ''): ?><span><a href="<?= e(su('privacy_url')) ?>"><?= t('footer.privacy') ?></a></span><?php endif; ?>
     </div>
   </div>

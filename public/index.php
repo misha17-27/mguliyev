@@ -332,7 +332,8 @@ include __DIR__ . '/../app/partials/head.php';
       <?php endif; ?>
       <div class="cg"><em><?= t('home.t133') ?></em><span><?= t('home.t134') ?></span></div>
       <?php /* Часы — из настройки панели, как в меню: копия в словаре с ней расходилась. */ ?>
-      <div class="cg"><em><?= t('home.t135') ?></em><span><?= e(sv('hours')) ?></span></div>
+      <div class="cg"><em><?= t('home.t135') ?></em><span><?= e(sv('hours')) ?> · <?= t('world.tz') ?></span></div>
+      <div class="cg"><em><?= t('world.h') ?></em><span><?= t('world.v') ?></span></div>
     </div>
     <?php /* Адрес с префиксом языка: send.php узнаёт язык только из адреса,
              и без префикса ответы и пометка языка в заявке были русскими. */ ?>

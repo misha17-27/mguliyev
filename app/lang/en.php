@@ -447,4 +447,10 @@ return [
     'svc.pd.h2' => 'How to reach support',
     'svc.pd.contacts' => 'Email and phone — on the contact page',
     'blog.more' => 'Read next',
+    // клиенты из любой страны: студия работает онлайн (со слов владельца)
+    'world.h' => 'Clients',
+    'world.v' => 'in any country, work done online',
+    'world.line' => 'We work with clients in any country: the brief, approvals and handover all happen online.',
+    'world.footer' => 'Working worldwide',
+    'world.tz' => 'Baku time (UTC+4)',
 ];

@@ -447,4 +447,10 @@ return [
     'svc.pd.h2' => 'Dəstəyə necə müraciət etməli',
     'svc.pd.contacts' => 'Poçt və telefon — əlaqə səhifəsində',
     'blog.more' => 'Bunları da oxuyun',
+    // клиенты из любой страны: студия работает онлайн (со слов владельца)
+    'world.h' => 'Müştərilər',
+    'world.v' => 'istənilən ölkədən, iş onlayn',
+    'world.line' => 'İstənilən ölkədən olan müştərilərlə işləyirik: brif, razılaşdırma və təhvil onlayn keçir.',
+    'world.footer' => 'Bütün dünya üzrə işləyirik',
+    'world.tz' => 'Bakı vaxtı ilə (UTC+4)',
 ];

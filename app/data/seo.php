@@ -20,11 +20,11 @@
 return [
     'home' => [
         'ru' => ['title' => 'Веб-студия в Баку — MGuliyev Studio: сайты, SEO, поддержка',
-                 'description' => 'Сайты под ключ с 2017 года: от структуры и дизайна до запуска. 54 проекта в Азербайджане и за рубежом, срок 10–25 дней, пакеты от ₼700, SEO и поддержка.'],
+                 'description' => 'Сайты под ключ с 2017 года: от структуры и дизайна до запуска. 54 проекта в Азербайджане и за рубежом, работаем онлайн по всему миру, пакеты от ₼700.'],
         'az' => ['title' => 'Bakıda veb-studiya: açar təhvili sayt — MGuliyev Studio',
-                 'description' => 'Bakıda 2017-ci ildən sayt və internet mağazaları: portfolioda 54 layihə, müddət 10–25 gün, paketlər ₼700-dən. Dizayn, irəlilətmə və dəstək də var.'],
+                 'description' => 'Bakıda 2017-ci ildən sayt və internet mağazaları, bütün dünyadan müştərilərlə onlayn işləyirik: portfolioda 54 layihə, paketlər ₼700-dən.'],
         'en' => ['title' => 'Baku Web Design Studio: Turnkey Websites — MGuliyev Studio',
-                 'description' => 'Websites and online stores in Baku since 2017: 54 projects in the portfolio, 10–25 days, packages from ₼700. Design, promotion and support too.'],
+                 'description' => 'Web design studio in Baku since 2017, working with clients worldwide: 54 projects, 10–25 days, packages from ₼700. Design, promotion and support.'],
     ],
     'uslugi' => [
         'ru' => ['title' => 'Услуги веб-студии: сайты, логотип, SEO и хостинг в Баку',
@@ -80,7 +80,7 @@ return [
         'az' => ['title' => 'Saytınızı kim hazırlayır: Bakıda veb-studiya, 2017-ci ildən',
                  'description' => 'Bakıda 2017-ci ildən veb-studiya: dörd istiqamət və 24 xidmət. İşi görənlərlə birbaşa danışırsınız, domen, hostinq və girişlər sizin adınıza olur.'],
         'en' => ['title' => 'Who Builds Your Site: Baku Web Design Studio since 2017',
-                 'description' => 'Web design studio in Baku since 2017: four areas, 24 services. You talk to the people doing the work; the domain, hosting and logins are in your name.'],
+                 'description' => 'Web design studio in Baku since 2017, working online with clients worldwide. You talk to the people doing the work; the domain and logins are yours.'],
     ],
     'price' => [
         'ru' => ['title' => 'Сколько стоит сайт в Баку: цены от ₼700 и что входит',
@@ -100,10 +100,10 @@ return [
     ],
     'contacts' => [
         'ru' => ['title' => 'Контакты MGuliyev Studio в Баку: телефон, почта, заявка',
-                 'description' => 'Телефон +994 55 215 53 63, info@mguliyev.com, пн–пт 10:00–19:00. Опишите задачу в форме заявки — ответим в течение 24 часов и пришлём предложение после брифа.'],
+                 'description' => 'Телефон +994 55 215 53 63, info@mguliyev.com, пн–пт 10:00–19:00 по Баку. Работаем онлайн с клиентами из любой страны — ответим в течение 24 часов.'],
         'az' => ['title' => 'Bakı studiyası ilə əlaqə: telefon, poçt, iş saatları',
-                 'description' => 'Telefon +994 55 215 53 63, info@mguliyev.com, B.e.–Cümə 10:00–19:00. Müraciət forması, ilk məktub üçün beş sətir və 24 saat ərzində cavab.'],
+                 'description' => 'Telefon +994 55 215 53 63, info@mguliyev.com, B.e.–Cümə 10:00–19:00 (Bakı vaxtı). İstənilən ölkədən müştərilərlə onlayn işləyirik.'],
         'en' => ['title' => 'Contact Our Studio in Baku: Phone, Email, Hours',
-                 'description' => 'Phone +994 55 215 53 63, info@mguliyev.com, Mon–Fri 10:00–19:00. A request form, five lines for a first message and a reply within 24 hours.'],
+                 'description' => 'Phone +994 55 215 53 63, info@mguliyev.com, Mon–Fri 10:00–19:00 Baku time (UTC+4). We work online with clients in any country.'],
     ],
 ];

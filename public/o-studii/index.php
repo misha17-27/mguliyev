@@ -16,6 +16,7 @@ $wc = works_count();   // число проектов — из данных по
     <p class="about-lead" style="margin-top:8px"><?= t('about.t3') ?></p>
     <p class="sub" style="margin-top:22px"><?= tn('about.t4', ['n' => $wc['n'], 'u' => plural($wc['n'], 'units.project')]) ?></p>
     <p class="sub"><?= t('about.t5') ?></p>
+    <p class="sub"><?= t('world.line') ?></p>
 
     <div style="margin-top:clamp(40px,5vw,68px)">
       <h2 class="disp" style="font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:16px"><?= t('about.t6') ?></h2>

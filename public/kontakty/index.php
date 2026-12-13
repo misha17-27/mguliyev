@@ -16,8 +16,9 @@ include __DIR__ . '/../../app/partials/head.php';
       <div class="cg"><em><?= t('contacts.t3') ?></em><a href="mailto:<?= e(s('email')) ?>"><?= e(sv('email')) ?></a></div>
       <div class="cg"><em><?= t('contacts.t4') ?></em><a href="<?= e(tel_href()) ?>"><?= e(sv('phone')) ?></a></div>
       <?php /* Часы — из настройки панели, как в меню: копия в словаре с ней расходилась. */ ?>
-      <div class="cg"><em><?= t('contacts.t5') ?></em><span><?= e(sv('hours')) ?></span></div>
+      <div class="cg"><em><?= t('contacts.t5') ?></em><span><?= e(sv('hours')) ?> · <?= t('world.tz') ?></span></div>
       <div class="cg"><em><?= t('contacts.t7') ?></em><span><?= t('contacts.t8') ?></span></div>
+      <div class="cg"><em><?= t('world.h') ?></em><span><?= t('world.v') ?></span></div>
     </div>
     <?php /* WhatsApp и адрес: кнопка и строка появляются, когда поля
            заполнены в панели. Пусто — ничего: студия работает онлайн,

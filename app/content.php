@@ -1023,6 +1023,8 @@ function schema_graph(array $ctx): array
     $same = array_values(array_filter([su('instagram'), su('facebook'), su('tiktok'), su('linkedin'), su('behance')],
                          static fn($u) => strpos($u, 'http') === 0));
     if ($same) $org['sameAs'] = $same;
+    /* Клиенты — из любой страны, работа онлайн (со слов владельца). */
+    $org['areaServed'] = 'Worldwide';
 
     $graph = [$org, [
         '@type'      => 'WebSite',
