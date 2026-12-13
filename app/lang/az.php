@@ -453,4 +453,5 @@ return [
     'world.line' => 'İstənilən ölkədən olan müştərilərlə işləyirik: brif, razılaşdırma və təhvil onlayn keçir.',
     'world.footer' => 'Bütün dünya üzrə işləyirik',
     'world.tz' => 'Bakı vaxtı ilə (UTC+4)',
+    'price.usd' => 'Digər ölkələrdən olan müştərilər ABŞ dolları ilə ödəyir.',   // со слов владельца
 ];

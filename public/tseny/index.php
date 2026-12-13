@@ -61,6 +61,7 @@ $packs = packs();
     <div style="margin-top:clamp(40px,5vw,68px)">
       <h2 class="disp" style="font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:16px"><?= t('price.t15') ?></h2>
       <p class="sub"><?= t('price.t16') ?></p>
+      <p class="sub" style="margin-top:12px"><?= t('price.usd') ?></p>
       <?php if (s('payment_methods') !== ''): ?>
       <p class="note" style="margin-top:14px"><?= e(s('payment_methods')) ?></p>
       <?php endif; ?>

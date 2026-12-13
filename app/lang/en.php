@@ -453,4 +453,5 @@ return [
     'world.line' => 'We work with clients in any country: the brief, approvals and handover all happen online.',
     'world.footer' => 'Working worldwide',
     'world.tz' => 'Baku time (UTC+4)',
+    'price.usd' => 'Clients from other countries pay in US dollars.',   // со слов владельца
 ];
