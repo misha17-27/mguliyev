@@ -15,6 +15,15 @@ $m   = $seo[$page ?? ''][I18n::$lang] ?? $seo[$page ?? ''][$cfg['default_lang']]
 
 $title       = $title       ?? $m['title']       ?? t('seo.fallback.title');
 $description = $description ?? $m['description'] ?? t('seo.fallback.desc');
+/* {projects} — число проектов, видимых на сайте, со словом в нужной форме:
+   «49 проектов», «49 layihə», «49 projects». Вписанное руками число
+   расходилось с портфолио, стоило скрыть проект в панели. */
+if (strpos($title . $description, '{projects}') !== false) {
+    $wn = works_count()['n'];
+    $wp = $wn . ' ' . plural($wn, 'units.project');
+    $title       = str_replace('{projects}', $wp, $title);
+    $description = str_replace('{projects}', $wp, $description);
+}
 $current     = $current     ?? '';
 $ogType      = $ogType      ?? 'website';
 

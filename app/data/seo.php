@@ -15,16 +15,17 @@
    отбирают друг у друга показы.
 
    В строках есть цифры: ₼700 / ₼1 190 / ₼1 800, сроки 10–25 дней и 3–6
-   месяцев, 54 проекта и 34 снимка. При изменении прайса или
+   месяцев. Число проектов — метка {projects}: её подставляет head.php из
+   портфолио, вписывать его руками не нужно. При изменении прайса или
    портфолио их надо поправить и здесь — иначе сниппет разойдётся со страницей. */
 return [
     'home' => [
         'ru' => ['title' => 'Веб-студия в Баку — MGuliyev Studio: сайты, SEO, поддержка',
-                 'description' => 'Сайты под ключ с 2017 года: от структуры и дизайна до запуска. 54 проекта в Азербайджане и за рубежом, работаем онлайн по всему миру, пакеты от ₼700.'],
+                 'description' => 'Сайты под ключ с 2017 года: от структуры и дизайна до запуска. {projects} в Азербайджане и за рубежом, работаем онлайн по всему миру, пакеты от ₼700.'],
         'az' => ['title' => 'Bakıda veb-studiya: açar təhvili sayt — MGuliyev Studio',
-                 'description' => 'Bakıda 2017-ci ildən sayt və internet mağazaları, bütün dünyadan müştərilərlə onlayn işləyirik: portfolioda 54 layihə, paketlər ₼700-dən.'],
+                 'description' => 'Bakıda 2017-ci ildən sayt və internet mağazaları, bütün dünyadan müştərilərlə onlayn işləyirik: portfolioda {projects}, paketlər ₼700-dən.'],
         'en' => ['title' => 'Baku Web Design Studio: Turnkey Websites — MGuliyev Studio',
-                 'description' => 'Web design studio in Baku since 2017, working with clients worldwide: 54 projects, 10–25 days, packages from ₼700. Design, promotion and support.'],
+                 'description' => 'Web design studio in Baku since 2017, working with clients worldwide: {projects}, 10–25 days, packages from ₼700. Design, promotion and support.'],
     ],
     'uslugi' => [
         'ru' => ['title' => 'Услуги веб-студии: сайты, логотип, SEO и хостинг в Баку',
@@ -67,7 +68,7 @@ return [
                  'description' => 'Hosting for your site and email, SSL, weekly backups, the domain in your name, a mailbox in one day. The first month of support is free.'],
     ],
     'portfolio' => [
-        'ru' => ['title' => 'Портфолио и примеры сайтов: 54 работы студии из Баку',
+        'ru' => ['title' => 'Портфолио и примеры сайтов: {projects} студии из Баку',
                  'description' => 'Сайты, сделанные под ключ для компаний Азербайджана и других стран: логистика, магазины, авто, стройка, промышленность, услуги. Примеры по отраслям.'],
         'az' => ['title' => 'Sayt hazırlanması: Bakıda veb-studiyanın işləri | MGuliyev',
                  'description' => 'MGuliyev Studio 2017-ci ildən Bakıda şirkətlər üçün sayt hazırlayır. Sahələr üzrə nümunələr: logistika, ticarət, avto, tikinti və əmlak, sənaye, xidmətlər.'],
